@@ -1,0 +1,9 @@
+{
+	"nodes":[
+		{"id":"21ad4b06bc6730c9","x":-260,"y":0,"width":250,"height":60,"type":"text","text":"What can we do to get here?"},
+		{"id":"09ca5036bbd87b3c","x":218,"y":3,"width":250,"height":60,"type":"text","text":"What are we doing here?"}
+	],
+	"edges":[
+		{"id":"878cc43bdc6bb926","fromNode":"21ad4b06bc6730c9","fromSide":"right","toNode":"09ca5036bbd87b3c","toSide":"left"}
+	]
+}
